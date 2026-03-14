@@ -1,0 +1,50 @@
+{
+  "templates": {
+    "产品介绍": {
+      "prompt": "展示{product_name}的{feature}，背景是{background}，风格{style}",
+      "example": "展示新款手机的拍照功能，背景是城市夜景，风格科技感"
+    },
+    "故事叙述": {
+      "prompt": "讲述关于{topic}的故事，场景{scene}，氛围{mood}",
+      "example": "讲述关于创业的故事，场景现代办公室，氛围励志"
+    },
+    "教程演示": {
+      "prompt": "演示如何{action}，步骤{steps}，视角{angle}",
+      "example": "演示如何制作咖啡，步骤清晰，视角第一人称"
+    },
+    "风景展示": {
+      "prompt": "{location}的{time}景色，天气{weather}，镜头{camera_movement}",
+      "example": "九寨沟的黄昏景色，天气晴朗，镜头缓慢推近"
+    },
+    "人物访谈": {
+      "prompt": "{person}在{location}讲述{topic}，灯光{lighting}",
+      "example": "CEO在办公室讲述创业历程，灯光柔和自然"
+    }
+  },
+  
+  "styles": {
+    "科技感": "futuristic, high-tech, neon lights, holographic elements",
+    "自然": "natural lighting, soft colors, organic, peaceful",
+    "动感": "dynamic, fast-paced, energetic, bold colors",
+    "温馨": "warm, cozy, soft focus, golden hour",
+    "专业": "professional, clean, minimalist, corporate",
+    "艺术": "artistic, creative, abstract, experimental"
+  },
+  
+  "backgrounds": {
+    "城市": "modern city skyline, urban environment",
+    "自然": "nature landscape, mountains, ocean, forest",
+    "室内": "interior space, office, home, studio",
+    "抽象": "abstract background, gradient, pattern",
+    "科技": "digital environment, cyberspace, data visualization"
+  },
+  
+  "camera_movements": {
+    "推近": "slow zoom in",
+    "拉远": "slow zoom out",
+    "平移": "pan left/right",
+    "环绕": "orbit around subject",
+    "跟随": "follow shot",
+    "固定": "static shot"
+  }
+}

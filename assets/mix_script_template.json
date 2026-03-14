@@ -1,0 +1,37 @@
+{
+  "clips": [
+    {
+      "file": "video1.mp4",
+      "start": 0,
+      "duration": 5,
+      "description": "开场片段"
+    },
+    {
+      "file": "video2.mp4",
+      "start": 2,
+      "duration": 3,
+      "description": "中间片段"
+    },
+    {
+      "file": "video3.mp4",
+      "start": 0,
+      "duration": 4,
+      "description": "结尾片段"
+    }
+  ],
+  "transition": "fade",
+  "transition_duration": 0.5,
+  "output_fps": 30,
+  "resolution": "1920x1080",
+  "audio": {
+    "background_music": "bgm.mp3",
+    "volume": 0.3
+  },
+  "subtitles": {
+    "enabled": true,
+    "font": "SimHei",
+    "size": 48,
+    "color": "#FFFFFF",
+    "position": "bottom"
+  }
+}

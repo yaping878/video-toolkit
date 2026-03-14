@@ -1,0 +1,16 @@
+# Video Toolkit Dependencies
+
+# 核心依赖
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# 脚本改写
+openai>=1.0.0
+openai-whisper>=20231117
+
+# 视频处理
+ffmpeg-python>=0.2.0
+
+# 工具库
+tqdm>=4.65.0
+colorama>=0.4.6
